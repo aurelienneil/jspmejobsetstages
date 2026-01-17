@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" role="img" aria-label="Étudiant heureux en montée vers le diplôme">
+  <defs>
+    <!-- Dégradés & Filtres -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0FAFF"/>
+      <stop offset="1" stop-color="#D6EEFF"/>
+    </linearGradient>
+    <linearGradient id="stepGrad" x1="0" x2="1">
+      <stop offset="0" stop-color="#06D6A0"/>
+      <stop offset="1" stop-color="#05B689"/>
+    </linearGradient>
+    <linearGradient id="treadHighlight" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="rgba(255,255,255,0.22)"/>
+      <stop offset="1" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+    <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#FFD166"/>
+    </marker>
+
+    <!-- Avatar réutilisable (viewBox 100x180) -->
+    <symbol id="avatar" viewBox="0 0 100 180">
+      <g id="avatar-base" filter="url(#softShadow)">
+        <!-- Jambes / chaussures -->
+        <rect x="22" y="120" width="18" height="50" rx="4" fill="#073B4C"/>
+        <rect x="60" y="120" width="18" height="50" rx="4" fill="#073B4C"/>
+        <!-- Torse -->
+        <rect x="18" y="64" width="64" height="60" rx="12" fill="#118AB2"/>
+        <!-- Bras (séparés pour animation) -->
+        <path id="arm-left" d="M18 84 Q 4 52 10 32" stroke="#EF476F" stroke-width="10" stroke-linecap="round" fill="none"/>
+        <path id="arm-right" d="M82 84 Q 96 52 90 32" stroke="#EF476F" stroke-width="10" stroke-linecap="round" fill="none"/>
+        <!-- Tête -->
+        <circle cx="50" cy="36" r="26" fill="#FFD166" stroke="#073B4C" stroke-width="2"/>
+        <circle cx="42" cy="34" r="3" fill="#073B4C"/>
+        <circle cx="58" cy="34" r="3" fill="#073B4C"/>
+        <path d="M40 46 Q50 56 60 46" stroke="#073B4C" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M30 24 Q50 10 70 24" fill="#073B4C"/>
+        <!-- Briefcase hidden by default (toggle via CSS/JS) -->
+        <g id="briefcase" transform="translate(10,110)" opacity="0">
+          <rect x="0" y="0" width="26" height="18" rx="3" fill="#073B4C"/>
+          <rect x="6" y="-6" width="14" height="6" rx="2" fill="#073B4C"/>
+        </g>
+      </g>
+    </symbol>
+
+    <!-- Chapeau et diplôme symboliques -->
+    <symbol id="mortarboard" viewBox="0 0 80 40">
+      <polygon points="40,2 2,14 40,26 78,14" fill="#073B4C"/>
+      <path d="M40 26 v10" stroke="#073B4C" stroke-width="2"/>
+      <path d="M40 26 q-10 12 20 12" stroke="#FFD166" stroke-width="3" stroke-linecap="round" fill="none"/>
+    </symbol>
+
+    <symbol id="diploma" viewBox="0 0 60 28">
+      <rect x="0" y="6" width="60" height="16" rx="8" fill="#FFFFFF" stroke="#073B4C" stroke-width="1.5"/>
+      <circle cx="18" cy="14" r="4" fill="#EF476F"/>
+      <path d="M40 9 l12 5" stroke="#FFD166" stroke-width="3" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+
+  <!-- Fond & décor -->
+  <rect width="1000" height="600" fill="url(#bgGrad)"/>
+  <g opacity="0.95">
+    <circle cx="880" cy="80" r="60" fill="#FFD166"/>
+    <ellipse cx="200" cy="120" rx="70" ry="30" fill="#FFFFFF" opacity="0.85"/>
+    <ellipse cx="260" cy="140" rx="48" ry="22" fill="#FFFFFF" opacity="0.85"/>
+  </g>
+
+  <!-- Sol -->
+  <rect x="0" y="520" width="1000" height="80" fill="#118AB2"/>
+
+  <!-- Paramètres (pour repères) :
+       baseGroundTop = 520
+       heights = [60,100,140,180,220,260]
+       topTreadY = [460,420,380,340,300,260]
+       stepX = [100,220,340,460,580,700]
+       stepCenterX = [150,270,390,510,630,750]
+       treadThickness = 16
+  -->
+
+  <!-- MARCHES (y = topTreadY ; height = baseGroundTop - topTreadY) -->
+  <!-- marche 0 -->
+  <g id="steps">
+    <rect x="100" y="460" width="100" height="60" rx="8" fill="url(#stepGrad)" stroke="#049a76" stroke-width="1.5"/>
+    <rect x="100" y="444" width="100" height="16" rx="4" fill="url(#treadHighlight)" pointer-events="none"/>
+
+    <!-- marche 1 -->
+    <rect x="220" y="420" width="100" height="100" rx="8" fill="url(#stepGrad)" stroke="#049a76" stroke-width="1.5"/>
+    <rect x="220" y="404" width="100" height="16" rx="4" fill="url(#treadHighlight)" pointer-events="none"/>
+
+    <!-- marche 2 -->
+    <rect x="340" y="380" width="100" height="140" rx="8" fill="url(#stepGrad)" stroke="#049a76" stroke-width="1.5"/>
+    <rect x="340" y="364" width="100" height="16" rx="4" fill="url(#treadHighlight)" pointer-events="none"/>
+
+    <!-- marche 3 -->
+    <rect x="460" y="340" width="100" height="180" rx="8" fill="url(#stepGrad)" stroke="#049a76" stroke-width="1.5"/>
+    <rect x="460" y="324" width="100" height="16" rx="4" fill="url(#treadHighlight)" pointer-events="none"/>
+
+    <!-- marche 4 -->
+    <rect x="580" y="300" width="100" height="220" rx="8" fill="url(#stepGrad)" stroke="#049a76" stroke-width="1.5"/>
+    <rect x="580" y="284" width="100" height="16" rx="4" fill="url(#treadHighlight)" pointer-events="none"/>
+
+    <!-- marche 5 (sommet) -->
+    <rect x="700" y="260" width="100" height="260" rx="8" fill="url(#stepGrad)" stroke="#049a76" stroke-width="1.5"/>
+    <rect x="700" y="244" width="100" height="16" rx="4" fill="url(#treadHighlight)" pointer-events="none"/>
+  </g>
+
+  <!-- Flèche d'ascension (passant par les centres des treads) -->
+  <path d="M150,452 C200,440 240,428 270,412 S360,384 390,372 S480,344 510,332 S600,314 630,292 S700,272 750,252"
+        fill="none" stroke="#FFD166" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowhead)" opacity="0.98"/>
+
+  <!-- Confettis / étoiles au sommet -->
+  <g transform="translate(750,200)">
+    <polygon points="-40,-28 -34,-12 -16,-12 -30,-2 -24,18 -40,8 -56,18 -50,-2 -64,-12 -46,-12" fill="#FFD166" opacity="0.95"/>
+    <polygon points="10,-6 16,10 34,10 20,22 26,38 10,28 -6,38 0,22 -14,10 6,10" fill="#FFD166" opacity="0.9"/>
+  </g>
+
+  <!-- Repères / drapeaux (milestones) : position calculée à topTreadY - 40 -->
+  <g>
+    <g transform="translate(150,420)">
+      <line x1="0" y1="40" x2="0" y2="-30" stroke="#073B4C" stroke-width="2"/>
+      <polygon points="0,-30 24,-20 0,-10" fill="#EF476F"/>
+      <text x="34" y="-6" font-family="Inter, Arial, sans-serif" font-size="12" fill="#073B4C">Stage</text>
+    </g>
+
+    <g transform="translate(270,380)">
+      <line x1="0" y1="40" x2="0" y2="-30" stroke="#073B4C" stroke-width="2"/>
+      <polygon points="0,-30 24,-20 0,-10" fill="#EF476F"/>
+      <text x="34" y="-6" font-family="Inter, Arial, sans-serif" font-size="12" fill="#073B4C">1er job</text>
+    </g>
+
+    <g transform="translate(390,340)">
+      <line x1="0" y1="40" x2="0" y2="-30" stroke="#073B4C" stroke-width="2"/>
+      <polygon points="0,-30 24,-20 0,-10" fill="#FFD166"/>
+      <text x="34" y="-6" font-family="Inter, Arial, sans-serif" font-size="12" fill="#073B4C">Promotion</text>
+    </g>
+
+    <g transform="translate(510,300)">
+      <line x1="0" y1="40" x2="0" y2="-30" stroke="#073B4C" stroke-width="2"/>
+      <polygon points="0,-30 24,-20 0,-10" fill="#EF476F"/>
+      <text x="34" y="-6" font-family="Inter, Arial, sans-serif" font-size="12" fill="#073B4C">Manager</text>
+    </g>
+
+    <g transform="translate(630,260)">
+      <line x1="0" y1="40" x2="0" y2="-30" stroke="#073B4C" stroke-width="2"/>
+      <polygon points="0,-30 24,-20 0,-10" fill="#06D6A0"/>
+      <text x="34" y="-6" font-family="Inter, Arial, sans-serif" font-size="12" fill="#073B4C">Lead</text>
+    </g>
+
+    <g transform="translate(750,220)">
+      <line x1="0" y1="40" x2="0" y2="-36" stroke="#073B4C" stroke-width="2"/>
+      <polygon points="0,-36 26,-26 0,-16" fill="#FFD166"/>
+      <text x="34" y="-12" font-family="Inter, Arial, sans-serif" font-size="12" fill="#073B4C">Diplôme</text>
+    </g>
+  </g>
+
+  <!-- Objets au pied (livres + laptop) -->
+  <g id="base-objects">
+    <rect x="120" y="445" width="90" height="12" rx="3" fill="#EF476F"/>
+    <rect x="130" y="430" width="100" height="12" rx="3" fill="#FFD166"/>
+    <rect x="110" y="415" width="110" height="12" rx="3" fill="#118AB2"/>
+    <text x="120" y="460" font-family="Inter, Arial" font-size="11" fill="#fff">Apprentissage</text>
+
+    <g transform="translate(260,410)">
+      <rect x="0" y="20" width="70" height="8" rx="1" fill="#073B4C"/>
+      <rect x="4" y="0" width="62" height="36" rx="3" fill="#06D6A0"/>
+    </g>
+  </g>
+
+  <!-- Avatar positionné AU SOMMET (marche index 5) :
+       topTreadY[5] = 260
+       avatarHeight = 180
+       bottom alignement = topTreadY - 2  -> YAvatar = (topTreadY - 2) - avatarHeight = 260 - 2 - 180 = 78
+  -->
+  <use href="#avatar" x="700" y="78" width="100" height="180"/>
+
+  <!-- Chapeau bien placé par rapport à l'avatar (ajuste si besoin) -->
+  <use href="#mortarboard" x="730" y="82" width="40" height="20"/>
+
+  <!-- Diplômes visibles près du sommet (ajuste x/y si tu veux les rapprocher) -->
+  <use href="#diploma" x="760" y="232" width="40" height="18"/>
+  <use href="#diploma" x="715" y="232" width="40" height="18"/>
+
+  <!-- Titre -->
+  <text x="60" y="70" font-family="Inter, Arial, sans-serif" font-size="28" fill="#073B4C" font-weight="700">Tremplin : Étudiant → Job → Succès</text>
+
+  <!-- Commentaire : Pour placer l'avatar sur la marche i (i=0..5) :
+       topTreadY = [460,420,380,340,300,260]
+       avatarY = (topTreadY[i] - 2) - avatarHeight
+       avatarX = stepX[i]  (où stepX = [100,220,340,460,580,700])
+       Exemple, marche 3 : topTreadY[3]=340 -> avatarY = 340-2-180 = 158
+  -->
+</svg>

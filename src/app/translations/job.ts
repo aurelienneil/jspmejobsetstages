@@ -1,0 +1,46 @@
+export const jobTranslations = {
+  fr: {
+    job_title: "Titre du poste",
+    job_description: "Description",
+    job_responsibilities: "Responsabilités",
+    job_requirements: "Exigences",
+    job_location: "Localisation",
+    job_type: "Type de contrat",
+    job_salary: "Rémunération",
+    job_duration: "Durée",
+    job_deadline: "Date limite de candidature",
+    job_apply: "Postuler",
+    job_applied: "Vous avez déjà postulé",
+    job_apply_login: "Connectez-vous pour postuler",
+    job_apply_candidate_only: "Seuls les candidats peuvent postuler",
+    job_not_found: "Offre introuvable",
+    job_loading: "Chargement de l'offre...",
+    job_back_to_list: "Retour à la liste des offres",
+
+    // Messages d’erreurs génériques
+    server_error: "Erreur interne du serveur",
+    job_id_missing: "L'identifiant du poste est manquant",
+  },
+  en: {
+    job_title: "Job Title",
+    job_description: "Description",
+    job_responsibilities: "Responsibilities",
+    job_requirements: "Requirements",
+    job_location: "Location",
+    job_type: "Contract Type",
+    job_salary: "Salary",
+    job_duration: "Duration",
+    job_deadline: "Application Deadline",
+    job_apply: "Apply",
+    job_applied: "You have already applied",
+    job_apply_login: "Please log in to apply",
+    job_apply_candidate_only: "Only candidates can apply",
+    job_not_found: "Job not found",
+    job_loading: "Loading job...",
+    job_back_to_list: "Back to job listings",
+
+    // Error messages
+    server_error: "Internal server error",
+    job_id_missing: "Job ID is missing",
+  },
+};

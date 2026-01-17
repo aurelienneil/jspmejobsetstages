@@ -1,0 +1,22 @@
+export const translations = {
+  fr: {
+    offline: 'Vous êtes hors ligne. Certaines fonctionnalités peuvent être limitées.',
+    unauthorized: 'Non authentifié',
+    invalid_recipient: 'Destinataire invalide',
+    user_not_found: 'Utilisateur introuvable',
+    connection_exists: 'Connexion déjà existante ou en attente',
+    connection_not_found: 'Connexion introuvable',
+    connection_processed: 'Connexion déjà traitée',
+    connection_sent: 'Demande envoyée',
+    connection_accepted: 'Connexion acceptée',
+    connection_rejected: 'Connexion rejetée',
+    connection_deleted: 'Connexion supprimée',
+    notification_deleted: 'Notification supprimée',
+    notification_load_error: 'Erreur lors du chargement des notifications',
+    notification_delete_error: 'Erreur lors de la suppression de la notification',
+    notification_type_request: 'Demande de connexion',
+    notification_type_accepted: 'Connexion acceptée',
+    notification_type_rejected: 'Connexion rejetée',
+    notification_type_deleted: 'Connexion supprimée',
+  },
+};

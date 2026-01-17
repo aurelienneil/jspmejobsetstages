@@ -1,0 +1,107 @@
+{
+  "pages": [
+    {
+      "title": "Identification de votre organisation/entreprise et de l’évaluateur (facultatif)",
+      "questions": [
+        {
+          "id": "enterpriseName",
+          "label": "1. Nom de l’entreprise *",
+          "type": "text",
+          "required": true,
+          "help": "Exemple : 'Entreprise XYZ'"
+        },
+        {
+          "id": "enterpriseStatus",
+          "label": "2. Statut de l’entreprise *",
+          "type": "checkbox",
+          "required": true,
+          "options": [
+            "Groupe",
+            "Filiale",
+            "Ets",
+            "SARL",
+            "SA",
+            "ONG-Association",
+            "Entreprise publique",
+            "Entreprise privée",
+            "Entreprise para-publique",
+            "Informelle",
+            "Locale",
+            "Multinationale",
+            "Autre"
+          ],
+          "help": "Sélectionnez une ou plusieurs options correspondant au statut de votre entreprise (ex. : SARL, Multinationale)"
+        }
+      ]
+    },
+    {
+      "title": "Contexte de l’organisme - 4.1 Compréhension du contexte et des enjeux",
+      "questions": [
+        {
+          "id": "countryCity",
+          "label": "3. Pays et ville siège de l’organisation *",
+          "type": "text",
+          "required": true,
+          "help": "Exemple : 'France, Paris'"
+        },
+        {
+          "id": "sector",
+          "label": "4. Secteurs d’activité *",
+          "type": "text",
+          "required": true,
+          "help": "Exemple : 'Technologie, Services'"
+        },
+        {
+          "id": "creationDate",
+          "label": "5. Date de création de l’organisation *",
+          "type": "date",
+          "required": true,
+          "help": "Exemple : 7 janvier 2019"
+        },
+        {
+          "id": "startDate",
+          "label": "6. Date de démarrage des activités de l’organisation *",
+          "type": "date",
+          "required": true,
+          "help": "Exemple : 7 janvier 2019"
+        },
+        {
+          "id": "employeesNumber",
+          "label": "7. Nombre d’employés *",
+          "type": "text",
+          "required": true,
+          "help": "Exemple : '50'"
+        },
+        {
+          "id": "evaluatorName",
+          "label": "8. Nom et prénom de l’évaluateur (facultatif)",
+          "type": "text",
+          "required": false,
+          "help": "Exemple : 'Jean Dupont'"
+        },
+        {
+          "id": "evaluatorRole",
+          "label": "9. Fonction de l’évaluateur (facultatif)",
+          "type": "text",
+          "required": false,
+          "help": "Exemple : 'Responsable Qualité'"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "description": "Diagnostic selon la norme ISO 9001:2015 est un outil conçu pour permettre aux différents utilisateurs d’évaluer la progression et la mise en place de leur système de management de la qualité.",
+    "lastUpdated": "27/09/2025 06:43",
+    "sourceUrl": "https://docs.google.com/forms/d/1xEzw9aNUhKYYY1n9TI2HHcW9AtZTtHyk-3f7GIOwJ6U/edit"
+  },
+  "adminOptions": {
+    "professionalReview": {
+      "enabled": true,
+      "message": "Souhaitez-vous que nos professionnels RH examinent vos données pour un diagnostic approfondi ?",
+      "actions": {
+        "accept": "Envoyer aux RH",
+        "decline": "Ne pas envoyer"
+      }
+    }
+  }
+}

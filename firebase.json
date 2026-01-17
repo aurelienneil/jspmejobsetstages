@@ -1,0 +1,29 @@
+{
+  "firestore": {
+    "database": "(default)",
+    "location": "europe-west1",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "storage": {
+    "rules": "storage.rules"
+  },
+  "hosting": {
+    "source": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "frameworksBackend": {
+      "region": "europe-west1",
+      "environmentVariables": {
+        "NEXTAUTH_URL": "https://djeuleaaurelien.web.app",
+        "NEXTAUTH_SECRET": "UneValeurAleatoirePlusLongue_Au_Moins_32_Caracteres_AleaAleatoireAlea",
+        "NODE_ENV": "production"
+      },
+      "maxInstances": 100,
+      "minInstances": 1
+    }
+  }
+}
